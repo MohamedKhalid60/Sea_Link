@@ -84,6 +84,40 @@ button, input, select, textarea { font: inherit; }
   .grid-3 { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 768px) {
+   .site-header .container {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .logo {
+    flex: 1;
+    font-size: 18px;
+  }
+
+  .logo small {
+    display: none;
+  }
+
+  .hamburger {
+    order: 2;
+  }
+
+  .header-actions {
+    order: 3;
+    width: 100%;
+  }
+
+  .header-actions select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .main-nav {
+    top: 100%;
+  }
   .grid-3, .grid-2 { grid-template-columns: 1fr; }
   .container { padding: 0 16px; }
   .hamburger { display: block; }
